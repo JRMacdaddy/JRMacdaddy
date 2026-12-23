@@ -1,19 +1,23 @@
 # Hi, I'm Jörn 👋
 
-### Events, executive programmes & venues | Enterprise tech, AI and Web3
+### Marketing, brand & events for complex technology
 
-I build the programmes that put the right people in the same room: flagship conferences, content advisory boards, executive formats, and the venues and logistics behind them. 20+ years on the brand side and in event production.
+I help technical companies explain what they build and get the right people
+in the room. 25 years across enterprise tech, premium brands and Web3.
 
-- 🎤 **Programmes & content:** Content advisory boards, speaker recruiting and keynote alignment with enterprise partners such as Vodafone, Deutsche Telekom and Heathrow Airport. Flagship formats such as Polkadot Decoded (up to 2,500 attendees) and the sub0 developer conference.
-- 🏛️ **Venues:** Currently mobilising conference and exhibition venues across Europe, from contract to the first day of operations.
-- 🔗 **Web3:** Head of Global Events & Travel at Parity Technologies (Polkadot). Built the global events function from zero: team of 5, 4 M USD annual budget, sponsor presences at Token2049, EthDenver and Korea Blockchain Week.
-- ✈️ **Travel:** Introduced and ran the global travel programme for up to 350 travellers: booking platform, corporate card and expense tooling, and global agreements with airlines and hotel groups.
-- 🏗️ **Previously:** Executive producer of SAP SAPPHIRE, Infiniti's brand launch in Europe, Messe Berlin (IFA, ticketing for around 1.4 million tickets a year) and leadership in event technology.
-- 🤖 **AI at work:** I use agents and MCP integrations day to day, for campaign reporting, ticketing status and automating large PMO tools.
+- 📣 **Brand & marketing:** Helped build the marketing departments at Infiniti
+  (European brand launch) and Parity Technologies. Marketing lead for
+  Polkadot's conference brands, Decoded and sub0: positioning, social
+  channels, AMAs, content.
+- 🎥 **Content:** Built the [Polkadot Events](https://www.youtube.com/@PolkadotEvents)
+  YouTube channel single-handedly: 143 videos, 2.5M+ views.
+- 🎤 **Events:** Polkadot Decoded (2,500 attendees), SAP SAPPHIRE, IFA Berlin.
+  Currently mobilising conference and exhibition venues across Europe.
+- 🪖 **Service:** Senior NCO in the German Armed Forces reserve, most recently
+  duty spokesperson in the Air Force press centre.
+- 🤖 **AI at work:** Agents and MCP integrations for campaign reporting,
+  ticketing status and large project plans.
 
 🌍 German · English · French
 
----
-
-*No code repos here (yet). My commits are conferences, contracts and well-run trips.*
 🔗 [Connect on LinkedIn](https://www.linkedin.com/in/jriccius)
