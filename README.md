@@ -13,8 +13,7 @@ in the room. 25 years across enterprise tech, premium brands and Web3.
   YouTube channel single-handedly: 143 videos, 2.5M+ views.
 - 🎤 **Events:** Polkadot Decoded (2,500 attendees), SAP SAPPHIRE, IFA Berlin.
   Currently mobilising conference and exhibition venues across Europe.
-- 🪖 **Service:** Senior NCO in the German Armed Forces reserve, most recently
-  duty spokesperson in the Air Force press centre.
+- 🪖 **Service:** Senior Public Affairs NCO in the German Armed Forces reserve.
 - 🤖 **AI at work:** Agents and MCP integrations for campaign reporting,
   ticketing status and large project plans.
 
