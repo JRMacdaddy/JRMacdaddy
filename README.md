@@ -3,7 +3,7 @@
 ### Marketing, brand & events for complex technology
 
 I help technical companies explain what they build and get the right people
-in the room. 25 years across enterprise tech, premium brands and Web3.
+in the room. 20+ years across enterprise tech, premium brands and Web3.
 
 - 📣 **Brand & marketing:** Helped build the marketing departments at Infiniti
   (European brand launch) and Parity Technologies. Marketing lead for
